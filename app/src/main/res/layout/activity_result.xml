@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fitsSystemWindows="true" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="32dp" android:gravity="center_horizontal" android:orientation="vertical"
+        android:paddingStart="53dp" android:paddingEnd="53dp">
+
+        <TextView android:id="@+id/tvLevelTitle" style="@style/MQ.Muted" android:text="@string/t_uroven_3_10" android:textSize="14sp"/>
+
+        <FrameLayout android:layout_width="100dp" android:layout_height="100dp" android:layout_marginTop="40dp"
+            android:background="@drawable/bg_trophy_circle">
+            <ImageView android:id="@+id/ivTrophy" android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="center"
+                android:src="@drawable/ic_trophy" android:tint="@color/yellow" android:importantForAccessibility="no"/>
+        </FrameLayout>
+
+        <TextView android:id="@+id/tvResultTitle" style="@style/MQ.Text" android:layout_marginTop="40dp" android:gravity="center" android:text="@string/t_uroven_proyden"
+            android:fontFamily="serif" android:textSize="28sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvCorrect" style="@style/MQ.Muted" android:layout_marginTop="6dp"
+            android:gravity="center" android:text="@string/t_verno_8_iz_10" android:textSize="14sp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="100dp" android:layout_marginTop="28dp"
+            android:background="@drawable/bg_card" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvStarsEarned" style="@style/MQ.Text" android:text="@string/t_80"
+                    android:textColor="@color/yellow" android:textSize="20sp"/>
+                <TextView style="@style/MQ.Text" android:layout_marginTop="2dp" android:text="@string/t_zvezd" android:textSize="12sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+                android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvMistakes" style="@style/MQ.Text" android:text="@string/t_2" android:textSize="20sp"/>
+                <TextView style="@style/MQ.Text" android:layout_marginTop="2dp" android:text="@string/t_oshibki" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <Space android:layout_width="1dp" android:layout_height="24dp" android:layout_weight="1"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="35dp" android:paddingEnd="35dp" android:paddingBottom="48dp">
+        <TextView android:id="@+id/btnNext" style="@style/MQ.Button.Primary" android:background="@drawable/bg_button_primary_r12"
+            android:text="@string/t_sleduyuschiy_uroven"/>
+        <TextView android:id="@+id/btnMenu" style="@style/MQ.Button" android:layout_marginTop="18dp"
+            android:background="@drawable/bg_button_outline_r11" android:text="@string/t_v_menyu"/>
+    </LinearLayout>
+    </LinearLayout>
+</ScrollView>

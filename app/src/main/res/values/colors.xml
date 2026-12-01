@@ -1,0 +1,22 @@
+<resources>
+    <color name="bg">#F6F4EB</color>
+    <color name="card">#FFFDF6</color>
+    <color name="stroke">#C5CCBC</color>
+    <color name="primary">#206047</color>
+    <color name="ink">#1A3027</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="hero">#204D3A</color>
+    <color name="cream">#FFF5D9</color>
+    <color name="yellow">#8A500C</color>
+    <color name="red">#A23A35</color>
+    <color name="heart">#AA433B</color>
+    <color name="green">#34693A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#182C22</color>
+    <color name="text_muted">#506257</color>
+    <color name="divider">#CCD2C4</color>
+    <color name="grad_start">#FFDEAD</color>
+    <color name="grad_end">#E4EDC6</color>
+    <color name="icon_bg">#E5EDDA</color>
+    <bool name="light_bars">true</bool>
+</resources>

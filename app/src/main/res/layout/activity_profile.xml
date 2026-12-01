@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fillViewport="true" android:fitsSystemWindows="true"
+    android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="24dp">
+
+        <TextView style="@style/MQ.Title" android:layout_width="match_parent" android:layout_marginTop="40dp" android:text="@string/t_profil"/>
+
+        <TextView android:id="@+id/tvAvatar" android:layout_width="100dp" android:layout_height="100dp" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="28dp" android:background="@drawable/bg_avatar" android:gravity="center"
+            android:text="@string/t_a" android:textColor="@color/on_primary" android:textSize="44sp"/>
+        <TextView android:id="@+id/tvName" style="@style/MQ.Text" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp" android:text="@string/t_aleks" android:textSize="20sp"/>
+        <TextView android:id="@+id/tvEmail" style="@style/MQ.Muted" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="4dp" android:text="@string/t_alex_mail_ru"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:orientation="horizontal">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1"
+                android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvLevelValue" style="@style/MQ.Text" android:text="@string/t_12" android:textColor="@color/ink" android:textSize="20sp"/>
+                <TextView style="@style/MQ.Text" android:gravity="center" android:text="@string/t_uroven" android:textSize="12sp"/>
+            </LinearLayout>
+            <Space android:layout_width="8dp" android:layout_height="match_parent"/>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1"
+                android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvStarsValue" style="@style/MQ.Text" android:text="@string/t_480" android:textColor="@color/ink" android:textSize="20sp"/>
+                <TextView style="@style/MQ.Text" android:gravity="center" android:text="@string/t_zvezd" android:textSize="12sp"/>
+            </LinearLayout>
+            <Space android:layout_width="8dp" android:layout_height="match_parent"/>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1"
+                android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvStreakValue" style="@style/MQ.Text" android:text="@string/t_5" android:textColor="@color/ink" android:textSize="20sp"/>
+                <TextView style="@style/MQ.Text" android:gravity="center" android:text="@string/t_dney_podryad" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="170dp" android:layout_marginTop="28dp"
+            android:background="@drawable/bg_card" android:orientation="vertical">
+
+            <LinearLayout android:id="@+id/rowAchievements" android:layout_width="match_parent" android:layout_height="0dp"
+                android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="24dp" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_medal"
+                    android:tint="@color/primary" android:importantForAccessibility="no"/>
+                <TextView style="@style/MQ.Text" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="16dp" android:text="@string/t_dostizheniya" android:textSize="16sp"/>
+                <TextView android:id="@+id/tvAchCount" style="@style/MQ.Muted" android:layout_marginEnd="24dp"/>
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp" android:background="@drawable/bg_divider"/>
+
+            <LinearLayout android:id="@+id/rowSettings" android:layout_width="match_parent" android:layout_height="0dp"
+                android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="24dp" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_settings"
+                    android:tint="@color/primary" android:importantForAccessibility="no"/>
+                <TextView style="@style/MQ.Text" android:layout_marginStart="16dp" android:text="@string/t_nastroyki" android:textSize="16sp"/>
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp" android:background="@drawable/bg_divider"/>
+
+            <LinearLayout android:id="@+id/rowPremium" android:layout_width="match_parent" android:layout_height="0dp"
+                android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingStart="24dp" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_diamond"
+                    android:tint="@color/primary" android:importantForAccessibility="no"/>
+                <TextView style="@style/MQ.Text" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="16dp" android:text="@string/t_premium" android:textSize="16sp"/>
+                <TextView android:id="@+id/tvPremiumStatus" style="@style/MQ.Muted" android:layout_marginEnd="24dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvLogout" style="@style/MQ.Text" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="32dp" android:padding="8dp" android:text="@string/t_vyyti"
+            android:textColor="@color/red" android:textSize="14sp"/>
+    </LinearLayout>
+</ScrollView>

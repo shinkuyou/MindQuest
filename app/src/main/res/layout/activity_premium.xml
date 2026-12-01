@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fitsSystemWindows="true">
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="72dp">
+
+            <TextView style="@style/MQ.Title" android:layout_width="match_parent" android:layout_marginTop="40dp"
+                android:text="@string/t_premium" android:textSize="26sp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="28dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView style="@style/MQ.Text" android:layout_width="0dp" android:layout_weight="1"
+                    android:text="@string/t_bolshe_vozmozhnostey_s_premium" android:textSize="24sp" android:textStyle="bold"/>
+                <ImageView android:layout_width="126dp" android:layout_height="120dp"
+                    android:src="@drawable/img_diamond" android:importantForAccessibility="no"/>
+            </LinearLayout>
+
+            <TextView style="@style/MQ.Text" android:layout_marginTop="8dp"
+                android:text="@string/t_igrayte_bez_ogranicheniy_npoluchayte_b"
+                android:textSize="14sp" android:lineSpacingMultiplier="1.15"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp"
+                android:background="@drawable/bg_premium_card" android:orientation="vertical" android:padding="20dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_crown"
+                        android:tint="@color/black" android:importantForAccessibility="no"/>
+                    <TextView style="@style/MQ.Text" android:layout_marginStart="8dp" android:text="@string/t_bezlimitnye_popytki"
+                        android:textColor="@color/black" android:textSize="14sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <TextView style="@style/MQ.Text" android:layout_marginTop="6dp"
+                    android:text="@string/t_otgadyvayte_zagadki_kazhdyy_den_nbez_o"
+                    android:textColor="@color/black" android:textSize="12sp"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+                    android:gravity="bottom" android:orientation="horizontal">
+                    <TextView android:id="@+id/tvPrice" style="@style/MQ.Text" android:text="@string/t_299" android:textColor="@color/black"
+                        android:textSize="16sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvPeriod" style="@style/MQ.Text" android:layout_marginStart="6dp" android:text="@string/t_mesyac"
+                        android:textColor="@color/black" android:textSize="12sp"/>
+                </LinearLayout>
+                <TextView android:id="@+id/btnSubscribe" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:layout_marginTop="6dp" android:background="@drawable/bg_button_primary" android:gravity="center"
+                    android:text="@string/t_oformit_podpisku" android:textColor="@color/on_primary" android:textSize="14sp"
+                    android:textStyle="bold" android:clickable="true" android:focusable="true"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:orientation="vertical" android:paddingStart="6dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_infinity"
+                android:tint="@color/primary" android:importantForAccessibility="no"/>
+            <TextView style="@style/MQ.Text" android:layout_marginStart="20dp" android:text="@string/t_bez_ogranicheniy_na_den" android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_star"
+                android:tint="@color/primary" android:importantForAccessibility="no"/>
+            <TextView style="@style/MQ.Text" android:layout_marginStart="20dp" android:text="@string/t_dopolnitelnye_kategorii" android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_gift"
+                android:tint="@color/primary" android:importantForAccessibility="no"/>
+            <TextView style="@style/MQ.Text" android:layout_marginStart="20dp" android:text="@string/t_eksklyuzivnye_zadaniya" android:textSize="14sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_block"
+                android:tint="@color/primary" android:importantForAccessibility="no"/>
+            <TextView style="@style/MQ.Text" android:layout_marginStart="20dp" android:text="@string/t_otklyuchenie_reklamy" android:textSize="14sp"/>
+        </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView android:id="@+id/tvHaveSub" android:minHeight="48dp" android:gravity="center_vertical" style="@style/MQ.Link" android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="28dp" android:padding="8dp" android:text="@string/t_u_menya_uzhe_est_podpiska" android:textSize="10sp"/>
+</FrameLayout>

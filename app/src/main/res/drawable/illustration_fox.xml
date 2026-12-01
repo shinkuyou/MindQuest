@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp" android:height="152dp" android:viewportWidth="220" android:viewportHeight="152">
+    <!-- A folded-paper fox on the drawing grid. -->
+    <path android:strokeColor="#3B6550" android:strokeWidth="0.7" android:pathData="M12,20H208 M12,44H208 M12,68H208 M12,92H208 M12,116H208 M12,140H208 M28,8V146 M52,8V146 M76,8V146 M100,8V146 M124,8V146 M148,8V146 M172,8V146 M196,8V146"/>
+    <path android:fillColor="#F4D797" android:pathData="M163,27a8,8 0,1 0,16 0a8,8 0,1 0,-16 0"/>
+    <path android:strokeColor="#ABD0A6" android:strokeWidth="1.5" android:pathData="M33,32h8 M37,28v8 M183,79h6 M186,76v6"/>
+    <path android:fillColor="#FBCA7C" android:pathData="M25,80L54,105L51,124Z"/>
+    <path android:fillColor="#D87547" android:pathData="M25,80L51,124L95,127L70,103L54,105Z"/>
+    <path android:fillColor="#E99859" android:pathData="M51,124L70,103L95,127Z"/>
+    <path android:fillColor="#F4AA60" android:pathData="M75,116L114,67L133,102L108,128L86,128Z"/>
+    <path android:fillColor="#C76B43" android:pathData="M86,128L114,67L122,109L108,128Z"/>
+    <path android:fillColor="#FFE2A5" android:pathData="M122,109L133,84L145,82L131,116L125,128L116,128Z"/>
+    <path android:fillColor="#EF9C5C" android:pathData="M108,68L103,36L125,49L145,26L148,57L166,67L138,85L120,86Z"/>
+    <path android:fillColor="#A9553D" android:pathData="M107,43L121,52L111,61Z M131,48L143,33L144,54Z"/>
+    <path android:fillColor="#FFD39A" android:pathData="M120,66L141,64L159,69L138,85Z"/>
+    <path android:fillColor="#142F26" android:pathData="M159,64L169,67L161,73Z M139,58a2,2 0,1 0,4 0a2,2 0,1 0,-4 0"/>
+    <path android:strokeColor="#A9BD95" android:strokeWidth="1.2" android:pathData="M30,131H152 M160,131h17"/>
+</vector>

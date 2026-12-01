@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка MindQuest: лампочка-идея. Всё внутри безопасной зоны адаптивной иконки (66x66 по центру). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateY="2">
+        <!-- лучи -->
+        <path
+            android:pathData="M54,22L54,26.5M69.6,32.4L72.8,29.2M38.4,32.4L35.2,29.2M76,48L80.5,48M32,48L27.5,48"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.6" />
+        <!-- колба с шейкой (симметрична относительно x = 54) -->
+        <path
+            android:fillColor="#FFD600"
+            android:pathData="M54,33C62.28,33 69,39.72 69,48C69,52.5 66.8,56 64.2,58.8C62.8,60.3 62,61.6 62,64L62,70L46,70L46,64C46,61.6 45.2,60.3 43.8,58.8C41.2,56 39,52.5 39,48C39,39.72 45.72,33 54,33Z" />
+        <!-- цоколь -->
+        <path
+            android:fillColor="#EDE8FF"
+            android:pathData="M46,71.5h16v3.5h-16z" />
+        <path
+            android:fillColor="#EDE8FF"
+            android:pathData="M49,76.5h10v3.5h-10z" />
+        <!-- нить накала -->
+        <path
+            android:pathData="M49.5,58L51.5,50L54,56L56.5,50L58.5,58"
+            android:strokeColor="#F59E0B"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="1.9" />
+        <!-- блик -->
+        <path
+            android:pathData="M44.9,42.75A10.5,10.5 0 0,1 49.5,38.5"
+            android:strokeColor="#FFF6B0"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.2" />
+    </group>
+</vector>
